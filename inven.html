@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Gadget Inventory Management</title>
+    <link rel="stylesheet" href="inven.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+       <nav class="nav" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-warehouse"></i>
+                <span>WarehousePro</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="inven.html" class="nav-link">Inventory</a></li>
+                <li><a href="login.html" class="nav-link">Login / sign-up</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="#contact" class="btn-demo">Get Demo</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+    <main>
+        <section class="header">
+            <h1>Tech Gadget Inventory</h1>
+            <button onclick="openForm()">Add Gadget</button>
+            <input type="text" id="search" placeholder="Search gadgets..." onkeyup="searchGadgets()" />
+        </section>
+        <section class="inventory-table">
+            <table>
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Image</th>
+                        <th>Name</th>
+                        <th>Brand</th>
+                        <th>Stock</th>
+                        <th>Price</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="gadget-list">
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <div class="modal" id="addGadgetModal">
+        <div class="modal-content">
+            <span class="close" onclick="closeForm()">&times;</span>
+            <h2>Add Tech Gadget</h2>
+            <form id="gadgetForm" onsubmit="addGadget(event)">
+                <input type="text" id="gadgetName" placeholder="Gadget Name" required>
+                <input type="text" id="gadgetBrand" placeholder="Brand" required>
+                <input type="number" id="gadgetStock" placeholder="Stock" min="1" required>
+                <input type="number" id="gadgetPrice" placeholder="Price (₹)" step="0.01" min="0" required>
+                <input type="url" id="gadgetImage" placeholder="Image URL" required>
+                <button type="submit">Add Gadget</button>
+            </form>
+        </div>
+    </div>
+    <button id="logout">logout</button>
+    <script src="inven.js"></script>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="inven.css" />
+  <style>
+    .about-section {
+  padding: 80px 20px 40px;
+  min-height: 70vh;
+  background: var(--light-bg); 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.about-header h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 0.8em;
+  color: var(--secondary-color); 
+  letter-spacing: 2px;
+}
+
+.about-header p {
+  color: var(--accent-color);
+  font-size: 1.2em;
+}
+
+.profile-card {
+  background: var(--white);
+  border-radius: 20px;
+  box-shadow: var(--shadow-md);
+  padding: 2em 1.2em 1.6em 1.2em;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.profile-card:hover {
+  transform: translateY(-8px) scale(1.025);
+  box-shadow: var(--shadow-lg);
+}
+
+.profile-image {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1.1em;
+  box-shadow: 0 3px 18px rgba(37,99,235,0.11);
+  border: 3px solid var(--primary-color); 
+  background: #eee;
+}
+
+.profile-name {
+  color: var(--secondary-color); 
+  font-weight: 700;
+  font-size: 1.2em;
+  margin-bottom: 0.3em;
+  letter-spacing: 1px;
+}
+
+.profile-role {
+  font-size: 0.98em;
+  color: var(--accent-color); 
+  font-weight: 600;
+  margin-bottom: 0.8em;
+}
+
+.profile-bio {
+  color: var(--text-color);
+  text-align: center;
+  font-size: 1em;
+  line-height: 1.6;
+}
+  </style>
+</head>
+<body>
+    <nav class="nav" id="nav">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-warehouse"></i>
+                <span>WarehousePro</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="inven.html" class="nav-link">Inventory</a></li>
+                <li><a href="#contact" class="nav-link">Contact us</a></li>
+                <li><a href="login.html" class="nav-link">Login / sign-up</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="#contact" class="btn-demo">Get Demo</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+  <section class="about-section">
+    <div class="about-header">
+      <h1>Meet Our Team</h1>
+      <p>Proudly building warehouse management solutions.</p>
+    </div><br>
+    <div class="profile-grid">
+      <div class="profile-card">
+        <img src="ak.jpg" alt="John Kumar" class="profile-image" />
+        <div class="profile-name">Abhishek Kumawat</div>
+        <div class="profile-role">25MCF1R03</div>
+        <div class="profile-bio">
+          Specialized in building fast, secure backend systems.<br>
+          Loves scalable APIs and competitive coding.<br>
+          C++ wizard and mentor to new members.
+        </div>
+      </div>
+      <br>
+      <div class="profile-card">
+        <img src="dev.jpg" alt="Devansh" class="profile-image" />
+        <div class="profile-name">Devansh Raghuvanshi</div>
+        <div class="profile-role">25MCF1R15</div>
+        <div class="profile-bio">
+          Passionate about beautiful, responsive interfaces.<br>
+          Crafts smooth user experiences in HTML, CSS, JS.<br>
+          Enjoys design systems and accessibility.
+        </div>
+      </div>
+      <br>
+      <div class="profile-card">
+        <img src="km.png" alt="Amit Singh" class="profile-image" />
+        <div class="profile-name">Krishna Mohan Tripathi</div>
+        <div class="profile-role">25MCF1R24</div>
+        <div class="profile-bio">
+          Handles warehouse data with precision.<br>
+          Loves optimizing queries and designing schemas.<br>
+          Data enthusiast and Spreadsheets pro.
+        </div>
+      </div>
+      <br>
+      <div class="profile-card">
+        <img src="rg.png" alt="Priya Das" class="profile-image" />
+        <div class="profile-name">Ritesh Garg</div>
+        <div class="profile-role">25MCF1R39</div>
+        <div class="profile-bio">
+          Bridges backend and frontend.<br>
+          Codes in JS, Python, and enjoys DevOps challenges.<br>
+          Keeps the team efficient and project smooth.
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
